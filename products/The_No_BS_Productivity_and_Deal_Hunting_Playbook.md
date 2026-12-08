@@ -15,6 +15,6 @@ Whenever I see a piece of gear, software, or game on sale:
 
 ## 2. Recent Deal Notes & Price Checks (Updated 2026-12-08)
 
-- **Quick heads-up on this price drop: 21-Year-Old Linux Kernel Flaw Enables Firewall B**: I've had this bookmarked for a couple months waiting for a decent discount. Checked the price history this morning and it's finally down to a reasonable number. Probably not worth it at full retail, but at this price it's a solid pickup if you actually need one.
-- **Tested a few options for Unprivileged users can hijack TCP ports on Linux — here's what stuck**: Spent way too much time last weekend comparing different setups on Reddit before settling on this one. No flashy gimmicks or annoying monthly subscriptions—it just works the way it's supposed to.
-- **Small weekend win: Cohere Transcribe 2: Open-Weight Speech Recognit**: With everything getting more expensive lately, I've been doing a strict audit on random everyday purchases. This is one of the few under-$20 pickups from the last few months that genuinely earned its spot on my desk.
+- **Quick heads-up on this price drop: After the Lead Detonation in Iowa**: I've had this bookmarked for a couple months waiting for a decent discount. Checked the price history this morning and it's finally down to a reasonable number. Probably not worth it at full retail, but at this price it's a solid pickup if you actually need one.
+- **Tested a few options for Vega — here's what stuck**: Spent way too much time last weekend comparing different setups on Reddit before settling on this one. No flashy gimmicks or annoying monthly subscriptions—it just works the way it's supposed to.
+- **Small weekend win: Copilot Fusion**: With everything getting more expensive lately, I've been doing a strict audit on random everyday purchases. This is one of the few under-$20 pickups from the last few months that genuinely earned its spot on my desk.
