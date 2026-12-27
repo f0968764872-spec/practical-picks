@@ -13,8 +13,8 @@ Whenever I see a piece of gear, software, or game on sale:
 
 ---
 
-## 2. Recent Deal Notes & Price Checks (Updated 2026-12-26)
+## 2. Recent Deal Notes & Price Checks (Updated 2026-12-27)
 
-- **Quick heads-up on this price drop: Using Opus 5.6? Check your projects/skills with **: I've had this bookmarked for a couple months waiting for a decent discount. Checked the price history this morning and it's finally down to a reasonable number. Probably not worth it at full retail, but at this price it's a solid pickup if you actually need one.
-- **Tested a few options for Turns out OpenAI's agents going rogue and creati — here's what stuck**: Spent way too much time last weekend comparing different setups on Reddit before settling on this one. No flashy gimmicks or annoying monthly subscriptions—it just works the way it's supposed to.
-- **Small weekend win: Everyone is building something and no one is usi**: With everything getting more expensive lately, I've been doing a strict audit on random everyday purchases. This is one of the few under-$20 pickups from the last few months that genuinely earned its spot on my desk.
+- **Quick heads-up on this price drop: Is buffer overflow detection already clean in Qw**: I've had this bookmarked for a couple months waiting for a decent discount. Checked the price history this morning and it's finally down to a reasonable number. Probably not worth it at full retail, but at this price it's a solid pickup if you actually need one.
+- **Tested a few options for UK Pirate Radio – Archive of British pirate radi — here's what stuck**: Spent way too much time last weekend comparing different setups on Reddit before settling on this one. No flashy gimmicks or annoying monthly subscriptions—it just works the way it's supposed to.
+- **Small weekend win: C/C++: Faster Than Light Compiler**: With everything getting more expensive lately, I've been doing a strict audit on random everyday purchases. This is one of the few under-$20 pickups from the last few months that genuinely earned its spot on my desk.
